@@ -124,6 +124,7 @@ function entryPlan() {
         asset_class: "stock",
         side: "buy",
         type: "market",
+        time_in_force: "day",
         notional: SLICE_NOTIONAL,
       });
     }
@@ -205,6 +206,7 @@ async function flatten() {
       asset_class: "stock",
       side: "sell",
       type: "market",
+      time_in_force: "day",
       qty: String(qty),
     });
     sold += 1;
