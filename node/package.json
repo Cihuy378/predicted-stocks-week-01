@@ -1,0 +1,1 @@
+{"description":"Low-variance quality mega-cap basket bot for the predicted-stocks-week-01 paper race","engines":{"node":">=22"},"name":"harbor-quality-momentum","private":true,"scripts":{"bot":"node bot.mjs","dry-run":"DRY_RUN=1 node bot.mjs"},"type":"module","version":"1.0.0"}
